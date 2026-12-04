@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/garv-agarwal-0273161b9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <a href="mailto:agarwalgarv494@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square" alt="Email" /></a>
   <a href="https://garv999.github.io/Portfolio/Garv_Agarwal_Resume.pdf"><img src="https://img.shields.io/badge/Resume-DD22DD?style=flat-square" alt="Resume" /></a>
-  <a href="https://leetcode.com/u/Garv999/"><img src="https://img.shields.io/badge/LeetCode-000000?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/Garv999/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=000000" alt="LeetCode" /></a>
 </p>
 
 ### Glad to see you here!!
